@@ -1,0 +1,7 @@
+{
+  "name": "you/cinemax",
+  "description": "Simple PHP MVC video site with points/levels and admin",
+  "type": "project",
+  "require": {},
+  "autoload": { "psr-4": { "App\\": "app/" } }
+}
